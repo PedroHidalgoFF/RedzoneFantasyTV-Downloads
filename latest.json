@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.8-alpha",
-  "versionCode": 18,
-  "file": "RedzoneFantasyTV-0.3.8-alpha.apk",
-  "sha256": "10860cb0540259caab124588d20dd12bd3d1c989e5b51b94d9abed07839c9ddf",
-  "notes": "Correcci\u00f3n de estabilidad: restaura la navegaci\u00f3n y cinta de 0.3.6, conserva accesos NFL, cat\u00e1logo ligero y ajustes; diagn\u00f3stico local de cierres sin credenciales. Selecci\u00f3n interactiva de jugadores temporalmente desactivada."
+  "versionName": "0.3.9-alpha",
+  "versionCode": 19,
+  "file": "RedzoneFantasyTV-0.3.9-alpha.apk",
+  "sha256": "0fefcdb62277595ada838eb0ac9e9855fd4db00063a79239439af0a06b252447",
+  "notes": "Cat\u00e1logo r\u00e1pido: cach\u00e9 cifrada de 6 horas, carga acotada de categor\u00edas, resultados parciales, m\u00e1ximo 1200 canales, gu\u00eda simplificada y menos im\u00e1genes pendientes. Conserva la correcci\u00f3n de estabilidad."
 }
