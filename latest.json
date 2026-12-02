@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.2.2-alpha",
-  "versionCode": 9,
-  "file": "RedzoneFantasyTV-0.2.2-alpha.apk",
-  "sha256": "49b5cb202ecb2b09f6bee838959dfa9e50ac1d8cd5af5e1b9b182655a9833527",
-  "notes": "Cinta Fantasy continua de derecha a izquierda con fotos de titulares propios y rivales, puntos y colores diferenciados. Marcador con avatares. Mantiene IPTV y firma permanente."
+  "versionName": "0.3.0-alpha",
+  "versionCode": 10,
+  "file": "RedzoneFantasyTV-0.3.0-alpha.apk",
+  "sha256": "8473e5f8c32afe435fdd591480721911d479606d3439ffa0fe1d09ad4ef3923b",
+  "notes": "TV First: inicio, marcador superior compacto, cinta inferior reducida, gu\u00eda lateral con video activo, b\u00fasqueda y favoritos, controles temporales y multiview experimental de dos canales."
 }
