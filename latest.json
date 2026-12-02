@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.6-alpha",
-  "versionCode": 37,
-  "file": "RedzoneFantasyTV-0.9.6-alpha.apk",
-  "sha256": "2de33a8c1c9b60e820db1e45b6e27ff406e1234acf4fc2cdc991f38865884121",
-  "notes": "Home Compact: iconos laterales m\u00e1s peque\u00f1os, cuenta Sleeper y nombre y logo Fantasy reales en la cabecera, fecha de canales conservada y bot\u00f3n Pr\u00f3ximamente/Ver ahora seg\u00fan horario o estado. Reproducci\u00f3n separada de M\u00e1s detalles. Conserva Smart Sync, programaci\u00f3n, Multiview y dise\u00f1o del reproductor."
+  "versionName": "0.9.7-alpha",
+  "versionCode": 38,
+  "file": "RedzoneFantasyTV-0.9.7-alpha.apk",
+  "sha256": "b59f10361f41da8107a3009e8bd6d001458eda89c0dde044df38eb21593edebc",
+  "notes": "Unified Rail: iconos m\u00e1s peque\u00f1os y agrupados, misma navegaci\u00f3n en inicio y reproductor, nombres desplegados solo al enfocar sin ampliar la barra ni reducir el video. Conserva cabecera Sleeper, botones din\u00e1micos, programaci\u00f3n, Smart Sync, Multiview y alertas."
 }
