@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.1-alpha",
-  "versionCode": 32,
-  "file": "RedzoneFantasyTV-0.9.1-alpha.apk",
-  "sha256": "8bddd21adf4efd7072fd96b0e0da63a39613f2e1addd9d6f87b9f29df383dc15",
-  "notes": "Fantasy Logo Reliability: carga prioritaria e independiente de logos personalizados de los equipos Fantasy, cach\u00e9 dedicada y reintentos incluso sin cambios de puntuaci\u00f3n. Conserva el marcador compacto y todas las funciones Game Day Lab de 0.9.0."
+  "versionName": "0.9.2-alpha",
+  "versionCode": 33,
+  "file": "RedzoneFantasyTV-0.9.2-alpha.apk",
+  "sha256": "3a6463caf96c1f277bdbd4b1e172dad8d5246785283752ef816233db96dbb954",
+  "notes": "Home Experience: nuevo inicio horizontal con cuatro tarjetas, fondo deportivo oscuro e iconos locales, navegaci\u00f3n de control remoto, acceso directo a Game Center, ajustes y \u00faltimo canal. Conserva correcci\u00f3n de logos 0.9.1 y Game Day Lab."
 }
