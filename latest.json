@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.0-alpha",
-  "versionCode": 31,
-  "file": "RedzoneFantasyTV-0.9.0-alpha.apk",
-  "sha256": "960163304394b7604f9702090c91b108fc1f19e90950958a8a3dca73449d1b3c",
-  "notes": "Game Day Experience: gu\u00eda NFL continua sin flechas, logos transparentes, alertas compactas en cola con tres estilos y Game Day Lab del jueves con jugadores relevantes de ambos equipos, seguimiento PPR de prueba y simulaci\u00f3n independiente. Conserva 0.8.0."
+  "versionName": "0.9.1-alpha",
+  "versionCode": 32,
+  "file": "RedzoneFantasyTV-0.9.1-alpha.apk",
+  "sha256": "8bddd21adf4efd7072fd96b0e0da63a39613f2e1addd9d6f87b9f29df383dc15",
+  "notes": "Fantasy Logo Reliability: carga prioritaria e independiente de logos personalizados de los equipos Fantasy, cach\u00e9 dedicada y reintentos incluso sin cambios de puntuaci\u00f3n. Conserva el marcador compacto y todas las funciones Game Day Lab de 0.9.0."
 }
