@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.10-alpha",
-  "versionCode": 41,
-  "file": "RedzoneFantasyTV-0.9.10-alpha.apk",
-  "sha256": "8fac4c84b05a2fc68e60c4b212d0da7a4a6ef2c04ab8af3245d055b3a35a7302",
-  "notes": "League Switch: cuenta Sleeper y lista de ligas guardadas cifradas, selector en cabecera con la liga activa y actualizaci\u00f3n de ligas sin volver a escribir usuario. Acceso Actualizar app junto a canales y b\u00fasqueda autom\u00e1tica de versiones en inicio y al volver a la app. Instalaci\u00f3n confirmada por Fire OS con firma e integridad verificadas. Conserva Sports Folders, Stealth Rail y Smart Sync."
+  "versionName": "0.9.11-alpha",
+  "versionCode": 42,
+  "file": "RedzoneFantasyTV-0.9.11-alpha.apk",
+  "sha256": "9b8f467609935e244392eb7333282ef7752ab76ab993c8ed34bcc9fc0a02034e",
+  "notes": "League Switch: cuenta Sleeper y lista de ligas guardadas cifradas, selector en cabecera con la liga activa y actualizaci\u00f3n de ligas sin volver a escribir usuario. Acceso Actualizar app junto a canales y b\u00fasqueda autom\u00e1tica de versiones en inicio y al volver a la app. Selector refrescado cada 6 horas, cambio de usuario sin cerrar sesi\u00f3n activa antes de validar. Instalaci\u00f3n confirmada por Fire OS con firma e integridad verificadas. Conserva Sports Folders, Stealth Rail y Smart Sync."
 }
