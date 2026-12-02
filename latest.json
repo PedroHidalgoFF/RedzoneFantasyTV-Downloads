@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.4-alpha",
-  "versionCode": 35,
-  "file": "RedzoneFantasyTV-0.9.4-alpha.apk",
-  "sha256": "d367df6bdfea5d53bc34361a2d68094df744b170f43f7c6de51e765d430ee2c9",
-  "notes": "Game Hub refinado: programaci\u00f3n por semana NFL con rutas alternativas y reutilizaci\u00f3n de Game Center, men\u00fa lateral de iconos con nombre solo al enfocar, banner dividido por colores de los 32 clubes, logos grandes y tarjetas con fecha, horario y estado. Conserva actualizaci\u00f3n de canales y reproductor."
+  "versionName": "0.9.5-alpha",
+  "versionCode": 36,
+  "file": "RedzoneFantasyTV-0.9.5-alpha.apk",
+  "sha256": "d77ca90dcce8720fd71b834a3e97f9f0ceb0c81e1353204302454fbf9ff375b4",
+  "notes": "Smart Sync: puntos reales de Sleeper correlacionados por jugador y partido con eventos ESPN, ventana acotada, prioridad de TD, deduplicaci\u00f3n de TD entre estad\u00edsticas y jugadas, fallback sin estimaciones y Anti-Spoiler sin duplicar el retraso. Consultas m\u00e1s frecuentes en vivo y pruebas de correlaci\u00f3n. Conserva dise\u00f1o y reproductor 0.9.4."
 }
