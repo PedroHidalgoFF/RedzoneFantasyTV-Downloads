@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.7-alpha",
-  "versionCode": 38,
-  "file": "RedzoneFantasyTV-0.9.7-alpha.apk",
-  "sha256": "b59f10361f41da8107a3009e8bd6d001458eda89c0dde044df38eb21593edebc",
-  "notes": "Unified Rail: iconos m\u00e1s peque\u00f1os y agrupados, misma navegaci\u00f3n en inicio y reproductor, nombres desplegados solo al enfocar sin ampliar la barra ni reducir el video. Conserva cabecera Sleeper, botones din\u00e1micos, programaci\u00f3n, Smart Sync, Multiview y alertas."
+  "versionName": "0.9.8-alpha",
+  "versionCode": 39,
+  "file": "RedzoneFantasyTV-0.9.8-alpha.apk",
+  "sha256": "90894dd35a03c8023a1076ebd206d5ed65945abc007d5bafaafe572f2d2ddbd4",
+  "notes": "Stealth Rail: barra lateral m\u00e1s peque\u00f1a y negra transl\u00facida durante reproducci\u00f3n, etiqueta enfocada en overlay independiente, Smart Fantasy con Smart Multiview, Alertas y Anti-Spoiler; Game Day Lab y herramientas de liga en Configuraci\u00f3n, Multiview manual directo. Conserva Smart Sync, dise\u00f1o de inicio y reproductor."
 }
