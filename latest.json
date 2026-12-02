@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.5.0-alpha",
-  "versionCode": 26,
-  "file": "RedzoneFantasyTV-0.5.0-alpha.apk",
-  "sha256": "f2ebbd2d935c59122bdd95e172e84896e380e1d8eb304a398ddad92c55132d1d",
-  "notes": "Smart Fantasy: alertas NFL y Fantasy, Anti-Spoiler persistente, sugerencias Multiview con confirmaci\u00f3n, estad\u00edsticas NFL bajo demanda y proyecciones orientativas con historial Sleeper y 4000 simulaciones. Conserva Game Center y optimizaciones."
+  "versionName": "0.6.0-alpha",
+  "versionCode": 27,
+  "file": "RedzoneFantasyTV-0.6.0-alpha.apk",
+  "sha256": "2873de3651c074de4988c8fd2c1319f1c69d46f710a641fe91dce3b94c4c37f2",
+  "notes": "Acabado visual premium: tema oscuro unificado, marca Fantasy TV en inicio y men\u00fa, foco blanco y paleta negro/rojo. Nueva actividad alias del launcher para intentar refrescar el icono sin cambiar paquete ni firma. Conserva Smart Fantasy y rendimiento."
 }
