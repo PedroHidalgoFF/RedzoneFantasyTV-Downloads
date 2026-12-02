@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.2.0-alpha",
-  "versionCode": 7,
-  "file": "RedzoneFantasyTV-0.2.0-alpha.apk",
-  "sha256": "b05f7262ef255efc1dcf4c175e17d07ff1119b37ee3dd7718ca8cf541e3c29f9",
-  "notes": "Marcador Fantasy, titulares, centro de liga, selector de semana y modo Classic de video con alertas. Conserva el reproductor IPTV y sus ajustes."
+  "versionName": "0.2.2-alpha",
+  "versionCode": 9,
+  "file": "RedzoneFantasyTV-0.2.2-alpha.apk",
+  "sha256": "49b5cb202ecb2b09f6bee838959dfa9e50ac1d8cd5af5e1b9b182655a9833527",
+  "notes": "Cinta Fantasy continua de derecha a izquierda con fotos de titulares propios y rivales, puntos y colores diferenciados. Marcador con avatares. Mantiene IPTV y firma permanente."
 }
