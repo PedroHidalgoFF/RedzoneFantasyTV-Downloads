@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.13-alpha",
-  "versionCode": 44,
-  "file": "RedzoneFantasyTV-0.9.13-alpha.apk",
-  "sha256": "2e763b5428b537ddf5beff646a3f77409844a9ce36612afc06e688bbd8a7d3bc",
-  "notes": "Clean Core: fuente Android consolidada, retiro de seis funciones privadas sin referencias y compilaci\u00f3n directa sin parches hist\u00f3ricos. Clasificaci\u00f3n: nombres en dos l\u00edneas, alternativas v\u00e1lidas de nombre y avatar de Sleeper, reintento de logos visibles con cach\u00e9 acotada. Conserva carrusel de marcadores, Smart Sync, IPTV, Multiview, selector de ligas y ajustes."
+  "versionName": "0.9.14-alpha",
+  "versionCode": 45,
+  "file": "RedzoneFantasyTV-0.9.14-alpha.apk",
+  "sha256": "68d12e6d86da22b8d780d00bcfd393bc3a1ae22cecbed71d571ac9b773b93cab",
+  "notes": "M\u00e1s canales: acceso visible desde Inicio y el men\u00fa de reproducci\u00f3n; gu\u00eda con carpetas IPTV, b\u00fasqueda, favoritos, filtros deportivos y programaci\u00f3n opcional del proveedor. Vista previa reutiliza la se\u00f1al actual, acciones Ver canal y Multiview, franjas Fantasy activas y carga bajo demanda con cach\u00e9 acotada. Conserva Clean Core, configuraci\u00f3n IPTV, selector de ligas y ajustes."
 }
