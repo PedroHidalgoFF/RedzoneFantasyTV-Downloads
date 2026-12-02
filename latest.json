@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.5-alpha",
-  "versionCode": 15,
-  "file": "RedzoneFantasyTV-0.3.5-alpha.apk",
-  "sha256": "edeb37befbafe4b918feb380edd42ebb40cab6125809d40694697e953a15f774",
-  "notes": "Modo ligero: consulta IPTV por categor\u00edas NFL, deportes y USA relevantes, sin cat\u00e1logo completo; equipos por p\u00e1ginas, carga de im\u00e1genes limitada y cinta con menor frecuencia de refresco."
+  "versionName": "0.3.6-alpha",
+  "versionCode": 16,
+  "file": "RedzoneFantasyTV-0.3.6-alpha.apk",
+  "sha256": "ef96ce8a1ab7db93b7a859981186e16df673580631d53884ece8282e7f8d844d",
+  "notes": "Accesos directos NFL Network, RedZone y RedZone Espa\u00f1ol, logos de equipos que sintonizan el canal correspondiente, barra reducida y selecci\u00f3n de se\u00f1al preferida con pulsaci\u00f3n larga. Mantiene cat\u00e1logo ligero."
 }
