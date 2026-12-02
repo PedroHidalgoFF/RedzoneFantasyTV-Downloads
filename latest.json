@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.8.0-alpha",
-  "versionCode": 30,
-  "file": "RedzoneFantasyTV-0.8.0-alpha.apk",
-  "sha256": "7a3c904141d72a87db94297329b27dff2605f4ceb8a3fe5e712646c3015b8d8e",
-  "notes": "Stealth Performance: franjas casi negras, video sin margen con modo llenar o ajustar, nombre del canal temporal, puntuaciones 00.00 con ancho fijo, calidad por pantalla, volumen, diagn\u00f3stico, b\u00fafer secundario acotado y recuperaci\u00f3n limitada de red. Conserva Smart Fantasy."
+  "versionName": "0.9.0-alpha",
+  "versionCode": 31,
+  "file": "RedzoneFantasyTV-0.9.0-alpha.apk",
+  "sha256": "960163304394b7604f9702090c91b108fc1f19e90950958a8a3dca73449d1b3c",
+  "notes": "Game Day Experience: gu\u00eda NFL continua sin flechas, logos transparentes, alertas compactas en cola con tres estilos y Game Day Lab del jueves con jugadores relevantes de ambos equipos, seguimiento PPR de prueba y simulaci\u00f3n independiente. Conserva 0.8.0."
 }
