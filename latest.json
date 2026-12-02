@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.3-alpha",
-  "versionCode": 13,
-  "file": "RedzoneFantasyTV-0.3.3-alpha.apk",
-  "sha256": "8ee5829cd7fcaf32aaf8879490940b79cab8708c3e2575cdc82b4dc606b10edc",
-  "notes": "Cinta Fantasy de dos l\u00edneas: nombre abreviado, posici\u00f3n y puntuaci\u00f3n independiente, ancho adaptable y emblema NFL cuando est\u00e9 disponible. Conserva gu\u00eda horizontal y multiview."
+  "versionName": "0.3.4-alpha",
+  "versionCode": 14,
+  "file": "RedzoneFantasyTV-0.3.4-alpha.apk",
+  "sha256": "37771444d4c3b8bd19a10ee42dfdf152d2e05dbaac9f62fafa4b0be0e72c8bae",
+  "notes": "NFL primero, filtro por categor\u00eda y 32 equipos, men\u00fa lateral compacto con foco blanco, organizador visual Multiview, tarjetas Fantasy con puntos independientes y horario/rival NFL opcionales."
 }
