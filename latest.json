@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.6.0-alpha",
-  "versionCode": 27,
-  "file": "RedzoneFantasyTV-0.6.0-alpha.apk",
-  "sha256": "2873de3651c074de4988c8fd2c1319f1c69d46f710a641fe91dce3b94c4c37f2",
-  "notes": "Acabado visual premium: tema oscuro unificado, marca Fantasy TV en inicio y men\u00fa, foco blanco y paleta negro/rojo. Nueva actividad alias del launcher para intentar refrescar el icono sin cambiar paquete ni firma. Conserva Smart Fantasy y rendimiento."
+  "versionName": "0.6.1-alpha",
+  "versionCode": 28,
+  "file": "RedzoneFantasyTV-0.6.1-alpha.apk",
+  "sha256": "398324e9ced5cf4d070ecae5dfe7ff21c256e616c673a6b0677c70c1b27d64ee",
+  "notes": "Marcador superior compacto de 28 dp, logos reales de liga, nombres y puntos centrados sin pron\u00f3sticos; cinta de jugadores de dos l\u00edneas con puntuaci\u00f3n independiente, foto peque\u00f1a y rival/horario. Conserva men\u00fa, video, Multiview y Smart Fantasy."
 }
