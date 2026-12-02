@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.10-alpha",
-  "versionCode": 20,
-  "file": "RedzoneFantasyTV-0.3.10-alpha.apk",
-  "sha256": "edf6ffdc39f707f05b150b7d9d6735d5178967074c100e049cedfc3a57f2f963",
-  "notes": "Gu\u00eda NFL de una sola fila de iconos sin textos descriptivos; Network, RedZone y RedZone Espa\u00f1ol directos. El logo NFL abre b\u00fasqueda y categor\u00edas en di\u00e1logo separado. Multiview usa la misma barra, mantiene cat\u00e1logo r\u00e1pido y estabilidad."
+  "versionName": "0.3.11-alpha",
+  "versionCode": 21,
+  "file": "RedzoneFantasyTV-0.3.11-alpha.apk",
+  "sha256": "6bf0f3e9484c17f247e8ba7be1c47eec3577dfe6d9d6c977e7a7be6631870322",
+  "notes": "Fantasy TV: nuevo nombre visible, icono y banner propios para Fire TV. Conserva paquete, firma, credenciales, cat\u00e1logo r\u00e1pido y barra compacta NFL de 0.3.10. La cinta interactiva sigue pendiente."
 }
