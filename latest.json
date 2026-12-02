@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.14-alpha",
-  "versionCode": 24,
-  "file": "RedzoneFantasyTV-0.3.14-alpha.apk",
-  "sha256": "3c342fe0cedd48e062dc0c375eb7c578e14195d8d1d0e869ac0a94abfdf7d16c",
-  "notes": "Cinta Fantasy interactiva: pausa, selecci\u00f3n por flechas, asignaci\u00f3n a pantallas 1\u20134 desde cat\u00e1logo local y reanudaci\u00f3n autom\u00e1tica. Conserva cach\u00e9s y barra NFL compacta, no crea conexiones duplicadas."
+  "versionName": "0.4.0-alpha",
+  "versionCode": 25,
+  "file": "RedzoneFantasyTV-0.4.0-alpha.apk",
+  "sha256": "7b607c18dd38cc29dab4bf8d95017281e115d327ad215b124fa890da58243bd6",
+  "notes": "NFL Game Center: calendario, marcadores y horarios locales, filtros, titulares de ambos equipos y asignaci\u00f3n de encuentros a Multiview. Consulta NFL compartida cada 90 segundos, conserva cinta interactiva, cat\u00e1logo ligero y cach\u00e9 de logos."
 }
