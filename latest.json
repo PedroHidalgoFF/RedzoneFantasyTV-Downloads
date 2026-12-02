@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.6.2-alpha",
-  "versionCode": 29,
-  "file": "RedzoneFantasyTV-0.6.2-alpha.apk",
-  "sha256": "5c0c36ea10f8f03d58f04ebebe42773494f0e214cbb220ce70fd167a792eec34",
-  "notes": "Marcador de 28 dp con logos de equipo desde metadata.avatar de Sleeper (sin fotos de perfil), grupos nombre-logo juntos y centrados; horarios NFL interpretados con o sin segundos y convertidos a la zona horaria local del Fire TV. Conserva interfaz y rendimiento."
+  "versionName": "0.8.0-alpha",
+  "versionCode": 30,
+  "file": "RedzoneFantasyTV-0.8.0-alpha.apk",
+  "sha256": "7a3c904141d72a87db94297329b27dff2605f4ceb8a3fe5e712646c3015b8d8e",
+  "notes": "Stealth Performance: franjas casi negras, video sin margen con modo llenar o ajustar, nombre del canal temporal, puntuaciones 00.00 con ancho fijo, calidad por pantalla, volumen, diagn\u00f3stico, b\u00fafer secundario acotado y recuperaci\u00f3n limitada de red. Conserva Smart Fantasy."
 }
