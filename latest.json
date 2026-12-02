@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.1.4-alpha",
-  "versionCode": 5,
-  "file": "RedzoneFantasyTV-0.1.4-alpha.apk",
-  "sha256": "2519501ab65bf212afa834dafd15349ab2ac6c7122bb4f38800a11e2d7d7a88e",
-  "notes": "MPEG-TS predeterminado para nuevas conexiones, opci\u00f3n expl\u00edcita de redirecciones HTTP para IPTV y conservaci\u00f3n de conexiones HTTPS para Sleeper y actualizaciones."
+  "versionName": "0.1.5-alpha",
+  "versionCode": 6,
+  "file": "RedzoneFantasyTV-0.1.5-alpha.apk",
+  "sha256": "90a2af43ea050105bba2905f4743f110a5f54e1a6f6c336132769bd6c52b888c",
+  "notes": "Actualizaci\u00f3n de canales en vivo sin reconectar, fecha de \u00faltima consulta, modos Autom\u00e1tico, MPEG-TS y HLS; conserva la opci\u00f3n de seguridad IPTV."
 }
