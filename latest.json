@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.5-alpha",
-  "versionCode": 36,
-  "file": "RedzoneFantasyTV-0.9.5-alpha.apk",
-  "sha256": "d77ca90dcce8720fd71b834a3e97f9f0ceb0c81e1353204302454fbf9ff375b4",
-  "notes": "Smart Sync: puntos reales de Sleeper correlacionados por jugador y partido con eventos ESPN, ventana acotada, prioridad de TD, deduplicaci\u00f3n de TD entre estad\u00edsticas y jugadas, fallback sin estimaciones y Anti-Spoiler sin duplicar el retraso. Consultas m\u00e1s frecuentes en vivo y pruebas de correlaci\u00f3n. Conserva dise\u00f1o y reproductor 0.9.4."
+  "versionName": "0.9.6-alpha",
+  "versionCode": 37,
+  "file": "RedzoneFantasyTV-0.9.6-alpha.apk",
+  "sha256": "2de33a8c1c9b60e820db1e45b6e27ff406e1234acf4fc2cdc991f38865884121",
+  "notes": "Home Compact: iconos laterales m\u00e1s peque\u00f1os, cuenta Sleeper y nombre y logo Fantasy reales en la cabecera, fecha de canales conservada y bot\u00f3n Pr\u00f3ximamente/Ver ahora seg\u00fan horario o estado. Reproducci\u00f3n separada de M\u00e1s detalles. Conserva Smart Sync, programaci\u00f3n, Multiview y dise\u00f1o del reproductor."
 }
