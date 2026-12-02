@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.2-alpha",
-  "versionCode": 33,
-  "file": "RedzoneFantasyTV-0.9.2-alpha.apk",
-  "sha256": "3a6463caf96c1f277bdbd4b1e172dad8d5246785283752ef816233db96dbb954",
-  "notes": "Home Experience: nuevo inicio horizontal con cuatro tarjetas, fondo deportivo oscuro e iconos locales, navegaci\u00f3n de control remoto, acceso directo a Game Center, ajustes y \u00faltimo canal. Conserva correcci\u00f3n de logos 0.9.1 y Game Day Lab."
+  "versionName": "0.9.3-alpha",
+  "versionCode": 34,
+  "file": "RedzoneFantasyTV-0.9.3-alpha.apk",
+  "sha256": "17e94f3f550290d87539b9bcfe92e058d52c8b8368154cbd92c626e8167f1957",
+  "notes": "Game Hub: inicio NFL con programaci\u00f3n din\u00e1mica y tarjetas por colores de equipos, marca Fantasy TV negra blanca y roja, navegaci\u00f3n lateral, acceso al reproductor existente, Smart Fantasy unificado y actualizaci\u00f3n manual de canales con fecha real persistida. Conserva Multiview, alertas y Game Day Lab."
 }
