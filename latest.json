@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.2-alpha",
-  "versionCode": 12,
-  "file": "RedzoneFantasyTV-0.3.2-alpha.apk",
-  "sha256": "da5f8d055632ee832e51db3f02d540916b9ff0f8bcf481fa497f9ba8da17b6eb",
-  "notes": "Gu\u00eda horizontal con canal actual visible, men\u00fa lateral, organizaci\u00f3n de pantallas y dise\u00f1os mosaico 2\u00d72 o principal con secundarias. Tres y cuatro transmisiones experimentales; audio seleccionable."
+  "versionName": "0.3.3-alpha",
+  "versionCode": 13,
+  "file": "RedzoneFantasyTV-0.3.3-alpha.apk",
+  "sha256": "8ee5829cd7fcaf32aaf8879490940b79cab8708c3e2575cdc82b4dc606b10edc",
+  "notes": "Cinta Fantasy de dos l\u00edneas: nombre abreviado, posici\u00f3n y puntuaci\u00f3n independiente, ancho adaptable y emblema NFL cuando est\u00e9 disponible. Conserva gu\u00eda horizontal y multiview."
 }
