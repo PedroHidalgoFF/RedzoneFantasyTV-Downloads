@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.4-alpha",
-  "versionCode": 14,
-  "file": "RedzoneFantasyTV-0.3.4-alpha.apk",
-  "sha256": "37771444d4c3b8bd19a10ee42dfdf152d2e05dbaac9f62fafa4b0be0e72c8bae",
-  "notes": "NFL primero, filtro por categor\u00eda y 32 equipos, men\u00fa lateral compacto con foco blanco, organizador visual Multiview, tarjetas Fantasy con puntos independientes y horario/rival NFL opcionales."
+  "versionName": "0.3.5-alpha",
+  "versionCode": 15,
+  "file": "RedzoneFantasyTV-0.3.5-alpha.apk",
+  "sha256": "edeb37befbafe4b918feb380edd42ebb40cab6125809d40694697e953a15f774",
+  "notes": "Modo ligero: consulta IPTV por categor\u00edas NFL, deportes y USA relevantes, sin cat\u00e1logo completo; equipos por p\u00e1ginas, carga de im\u00e1genes limitada y cinta con menor frecuencia de refresco."
 }
