@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.13-alpha",
-  "versionCode": 23,
-  "file": "RedzoneFantasyTV-0.3.13-alpha.apk",
-  "sha256": "1cbadba7dad67fafa314f427ae6f0fce8f2fba553d68bc9259f12666cb8fc3b9",
-  "notes": "Barra NFL de ancho completo, logos sin letras detr\u00e1s, cach\u00e9 de logotipos en disco y metadatos expl\u00edcitos de icono/banner del launcher, verificados en APK. Mantiene paquete y firma."
+  "versionName": "0.3.14-alpha",
+  "versionCode": 24,
+  "file": "RedzoneFantasyTV-0.3.14-alpha.apk",
+  "sha256": "3c342fe0cedd48e062dc0c375eb7c578e14195d8d1d0e869ac0a94abfdf7d16c",
+  "notes": "Cinta Fantasy interactiva: pausa, selecci\u00f3n por flechas, asignaci\u00f3n a pantallas 1\u20134 desde cat\u00e1logo local y reanudaci\u00f3n autom\u00e1tica. Conserva cach\u00e9s y barra NFL compacta, no crea conexiones duplicadas."
 }
