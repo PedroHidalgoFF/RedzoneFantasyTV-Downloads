@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.8-alpha",
-  "versionCode": 39,
-  "file": "RedzoneFantasyTV-0.9.8-alpha.apk",
-  "sha256": "90894dd35a03c8023a1076ebd206d5ed65945abc007d5bafaafe572f2d2ddbd4",
-  "notes": "Stealth Rail: barra lateral m\u00e1s peque\u00f1a y negra transl\u00facida durante reproducci\u00f3n, etiqueta enfocada en overlay independiente, Smart Fantasy con Smart Multiview, Alertas y Anti-Spoiler; Game Day Lab y herramientas de liga en Configuraci\u00f3n, Multiview manual directo. Conserva Smart Sync, dise\u00f1o de inicio y reproductor."
+  "versionName": "0.9.9-alpha",
+  "versionCode": 40,
+  "file": "RedzoneFantasyTV-0.9.9-alpha.apk",
+  "sha256": "9cd4aebc2cbdd5b927aef39cf5974c61ed2568e7340e47995f05929be747c554",
+  "notes": "Sports Folders: selector de carpetas deportivas reales del proveedor (NBA, F1, Champions y otras), carga bajo demanda, cach\u00e9 acotada y canales seleccionados recordados. Conserva NFL, men\u00fa Stealth Rail, Smart Fantasy simplificado, Game Day Lab en Configuraci\u00f3n y Smart Sync."
 }
