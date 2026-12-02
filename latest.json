@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.7-alpha",
-  "versionCode": 17,
-  "file": "RedzoneFantasyTV-0.3.7-alpha.apk",
-  "sha256": "4eb7bfccbb4d89b9785b3b0e2f35e776524516c69a87f5d910e317afe88055e2",
-  "notes": "Multiview con selector de equipos NFL priorizado por titulares; cinta Fantasy navegable y pausada al seleccionar, asignaci\u00f3n de se\u00f1al a pantallas 1\u20134 y reanudaci\u00f3n autom\u00e1tica. Mantiene cat\u00e1logo ligero."
+  "versionName": "0.3.8-alpha",
+  "versionCode": 18,
+  "file": "RedzoneFantasyTV-0.3.8-alpha.apk",
+  "sha256": "10860cb0540259caab124588d20dd12bd3d1c989e5b51b94d9abed07839c9ddf",
+  "notes": "Correcci\u00f3n de estabilidad: restaura la navegaci\u00f3n y cinta de 0.3.6, conserva accesos NFL, cat\u00e1logo ligero y ajustes; diagn\u00f3stico local de cierres sin credenciales. Selecci\u00f3n interactiva de jugadores temporalmente desactivada."
 }
