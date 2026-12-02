@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.0-alpha",
-  "versionCode": 10,
-  "file": "RedzoneFantasyTV-0.3.0-alpha.apk",
-  "sha256": "8473e5f8c32afe435fdd591480721911d479606d3439ffa0fe1d09ad4ef3923b",
-  "notes": "TV First: inicio, marcador superior compacto, cinta inferior reducida, gu\u00eda lateral con video activo, b\u00fasqueda y favoritos, controles temporales y multiview experimental de dos canales."
+  "versionName": "0.3.1-alpha",
+  "versionCode": 11,
+  "file": "RedzoneFantasyTV-0.3.1-alpha.apk",
+  "sha256": "9ea63b9c1969c63c1cbdc57172654535a46341f03da0dcacfb64ef7333e57cc6",
+  "notes": "Inicio guiado IPTV \u2192 Sleeper \u2192 canales, logos HTTPS del proveedor, botones con foco rojo de alto contraste, men\u00fa compacto y marco verde de audio en Multiview seleccionable con flechas."
 }
