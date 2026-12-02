@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.12-alpha",
-  "versionCode": 22,
-  "file": "RedzoneFantasyTV-0.3.12-alpha.apk",
-  "sha256": "c62485de62a22f58d804444c5ae8e0310e1617ab1be1371281ac06cbe91ce975",
-  "notes": "Fantasy TV con el icono y banner aportados por el usuario: F blanca, costuras de bal\u00f3n, reproducci\u00f3n roja y fondo negro. Im\u00e1genes adaptadas al launcher; conserva todas las funciones y el rendimiento."
+  "versionName": "0.3.13-alpha",
+  "versionCode": 23,
+  "file": "RedzoneFantasyTV-0.3.13-alpha.apk",
+  "sha256": "1cbadba7dad67fafa314f427ae6f0fce8f2fba553d68bc9259f12666cb8fc3b9",
+  "notes": "Barra NFL de ancho completo, logos sin letras detr\u00e1s, cach\u00e9 de logotipos en disco y metadatos expl\u00edcitos de icono/banner del launcher, verificados en APK. Mantiene paquete y firma."
 }
