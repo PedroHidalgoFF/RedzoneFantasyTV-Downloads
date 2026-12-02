@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.3.11-alpha",
-  "versionCode": 21,
-  "file": "RedzoneFantasyTV-0.3.11-alpha.apk",
-  "sha256": "6bf0f3e9484c17f247e8ba7be1c47eec3577dfe6d9d6c977e7a7be6631870322",
-  "notes": "Fantasy TV: nuevo nombre visible, icono y banner propios para Fire TV. Conserva paquete, firma, credenciales, cat\u00e1logo r\u00e1pido y barra compacta NFL de 0.3.10. La cinta interactiva sigue pendiente."
+  "versionName": "0.3.12-alpha",
+  "versionCode": 22,
+  "file": "RedzoneFantasyTV-0.3.12-alpha.apk",
+  "sha256": "c62485de62a22f58d804444c5ae8e0310e1617ab1be1371281ac06cbe91ce975",
+  "notes": "Fantasy TV con el icono y banner aportados por el usuario: F blanca, costuras de bal\u00f3n, reproducci\u00f3n roja y fondo negro. Im\u00e1genes adaptadas al launcher; conserva todas las funciones y el rendimiento."
 }
