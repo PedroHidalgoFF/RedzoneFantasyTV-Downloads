@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.3-alpha",
-  "versionCode": 34,
-  "file": "RedzoneFantasyTV-0.9.3-alpha.apk",
-  "sha256": "17e94f3f550290d87539b9bcfe92e058d52c8b8368154cbd92c626e8167f1957",
-  "notes": "Game Hub: inicio NFL con programaci\u00f3n din\u00e1mica y tarjetas por colores de equipos, marca Fantasy TV negra blanca y roja, navegaci\u00f3n lateral, acceso al reproductor existente, Smart Fantasy unificado y actualizaci\u00f3n manual de canales con fecha real persistida. Conserva Multiview, alertas y Game Day Lab."
+  "versionName": "0.9.4-alpha",
+  "versionCode": 35,
+  "file": "RedzoneFantasyTV-0.9.4-alpha.apk",
+  "sha256": "d367df6bdfea5d53bc34361a2d68094df744b170f43f7c6de51e765d430ee2c9",
+  "notes": "Game Hub refinado: programaci\u00f3n por semana NFL con rutas alternativas y reutilizaci\u00f3n de Game Center, men\u00fa lateral de iconos con nombre solo al enfocar, banner dividido por colores de los 32 clubes, logos grandes y tarjetas con fecha, horario y estado. Conserva actualizaci\u00f3n de canales y reproductor."
 }
