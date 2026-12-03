@@ -1,9 +1,9 @@
 {
   "packageName": "com.gridironplus.tv",
-  "versionName": "0.1.0-alpha",
-  "versionCode": 1,
-  "file": "GridironPlus-0.1.0-alpha.apk",
-  "sha256": "b838cf022f9ccf9c9ede97d0aab9feca9d9fb69a4bce622eeb99e93b0d1c2270",
-  "sourceCommit": "8a4e76e9d6e8f96773776386c9489570dd76f6e6",
-  "notes": "Gridiron+: Inicio NFL, deportes, guía IPTV y catálogo de películas y series. Aplicación independiente con sus propios ajustes y actualizaciones. Incluye las franjas Fantasy, Multiview y conexión Xtream configurada en el dispositivo."
+  "versionName": "0.2.0-alpha",
+  "versionCode": 2,
+  "file": "GridironPlus-0.2.0-alpha.apk",
+  "sha256": "0ca71fae243d84d18a31b66d1d6ad1b8f0fe179714aa22c5b29b8f4f46d9f042",
+  "sourceCommit": "20f6ad48598d1fd0ea61071d16f8b472d4acb29d",
+  "notes": "Gridiron+ 0.2: navegación lateral, foco con color del equipo, guía rápida sobre video, controles Fire TV, Multiview ampliable y catálogo con hero silencioso y Mi Lista. Conserva IPTV y Fantasy; ajustes y actualizaciones independientes."
 }
