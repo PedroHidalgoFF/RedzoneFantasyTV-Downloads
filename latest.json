@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.14-alpha",
-  "versionCode": 45,
-  "file": "RedzoneFantasyTV-0.9.14-alpha.apk",
-  "sha256": "68d12e6d86da22b8d780d00bcfd393bc3a1ae22cecbed71d571ac9b773b93cab",
-  "notes": "M\u00e1s canales: acceso visible desde Inicio y el men\u00fa de reproducci\u00f3n; gu\u00eda con carpetas IPTV, b\u00fasqueda, favoritos, filtros deportivos y programaci\u00f3n opcional del proveedor. Vista previa reutiliza la se\u00f1al actual, acciones Ver canal y Multiview, franjas Fantasy activas y carga bajo demanda con cach\u00e9 acotada. Conserva Clean Core, configuraci\u00f3n IPTV, selector de ligas y ajustes."
+  "versionName": "0.9.15-alpha",
+  "versionCode": 46,
+  "file": "RedzoneFantasyTV-0.9.15-alpha.apk",
+  "sha256": "aee9d64d9715d809fa0715243b63ec3d59f62cb085d4a306adc556328ae04a69",
+  "notes": "Live Focus: marcador superior con tres d\u00edgitos y dos decimales (000.00). Tu enfrentamiento permanece 30 segundos, seguido de una sola vuelta de los dem\u00e1s a 4 segundos por duelo. Las alertas de puntos llevan la cinta inferior al jugador correspondiente, la mantienen visible durante el aviso y despu\u00e9s contin\u00faa el recorrido, respetando Anti-Spoiler y la navegaci\u00f3n con el mando. Incluye Channel Guide con carpetas IPTV, b\u00fasqueda, favoritos y programaci\u00f3n opcional."
 }
