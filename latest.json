@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.17-alpha",
-  "versionCode": 48,
-  "file": "RedzoneFantasyTV-0.9.17-alpha.apk",
-  "sha256": "629b7d6b41f389862efb0ab4fa37baa650dd5526225214976b15ddfa7cced607",
-  "notes": "Quiet View 2: cinta oculta por dos minutos, revisi\u00f3n peri\u00f3dica de tres vueltas y una vuelta completa despu\u00e9s de alertas durante el descanso. Alertas verdes desde +2.00 y rojas desde -1.00, con puntos confirmados y Anti-Spoiler. Marcador compacto sin espacio sobrante y VS centrado. Conserva Channel Guide y configuraci\u00f3n."
+  "versionName": "0.9.18-alpha",
+  "versionCode": 49,
+  "file": "RedzoneFantasyTV-0.9.18-alpha.apk",
+  "sha256": "dc63939fbdaab8944048967423d64988ebf40049368ba24fbcc71f24650b0c1c",
+  "notes": "Live Stats: consulta de puntos Sleeper cada 5 s durante juegos activos y estad\u00edsticas reales disponibles. La cinta aparece al entrar a un canal, descansa dos minutos tras sus tres vueltas y mantiene un ciclo independiente de alertas y cambios del marcador. Alertas verdes y rojas sin reiniciar el descanso, Anti-Spoiler, Channel Guide y configuraci\u00f3n conservados."
 }
