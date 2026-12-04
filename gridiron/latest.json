@@ -1,9 +1,0 @@
-{
-  "packageName": "com.gridironplus.tv",
-  "versionName": "0.2.0-alpha",
-  "versionCode": 2,
-  "file": "GridironPlus-0.2.0-alpha.apk",
-  "sha256": "0ca71fae243d84d18a31b66d1d6ad1b8f0fe179714aa22c5b29b8f4f46d9f042",
-  "sourceCommit": "20f6ad48598d1fd0ea61071d16f8b472d4acb29d",
-  "notes": "Gridiron+ 0.2: navegación lateral, foco con color del equipo, guía rápida sobre video, controles Fire TV, Multiview ampliable y catálogo con hero silencioso y Mi Lista. Conserva IPTV y Fantasy; ajustes y actualizaciones independientes."
-}
