@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.19-alpha",
-  "versionCode": 50,
-  "file": "RedzoneFantasyTV-0.9.19-alpha.apk",
-  "sha256": "4e7bd83ccf5712a0e6b3388b4bc88e37d74d3748d95bfc8661db5d893918a86e",
-  "notes": "Safe View: al aparecer la cinta inferior se reserva su altura real y el video se ajusta proporcionalmente sin recortar el marcador de la transmisi\u00f3n. Al ocultarse recupera el \u00e1rea completa y la preferencia de imagen. Marcador Fantasy superior flotante. Icono y banner PNG xhdpi para mejorar la compatibilidad del launcher Fire TV. Conserva Live Stats, alertas y Channel Guide."
+  "versionName": "0.9.20-alpha",
+  "versionCode": 51,
+  "file": "RedzoneFantasyTV-0.9.20-alpha.apk",
+  "sha256": "bb2e57561f2ded2d331405463ec85255006f88b91b02966636601958a2520903",
+  "notes": "Live Sync: consulta compartida de puntos Sleeper cada 3 segundos durante partidos, seg\u00fan horario y estado NFL, incluidos festivos. Reduce consultas fuera de juego y ante fallos. La consulta de semana NFL y las descripciones ESPN ya no bloquean los puntos. Anti-Spoiler 0 elimina la espera interna de Smart Sync; un retraso elegido limita toda la espera de sincronizaci\u00f3n. Actualiza los puntos de la cinta sin reconstruir tarjetas. Conserva Safe View, firma permanente y actualizaci\u00f3n desde la app."
 }
