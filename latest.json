@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.18-alpha",
-  "versionCode": 49,
-  "file": "RedzoneFantasyTV-0.9.18-alpha.apk",
-  "sha256": "dc63939fbdaab8944048967423d64988ebf40049368ba24fbcc71f24650b0c1c",
-  "notes": "Live Stats: consulta de puntos Sleeper cada 5 s durante juegos activos y estad\u00edsticas reales disponibles. La cinta aparece al entrar a un canal, descansa dos minutos tras sus tres vueltas y mantiene un ciclo independiente de alertas y cambios del marcador. Alertas verdes y rojas sin reiniciar el descanso, Anti-Spoiler, Channel Guide y configuraci\u00f3n conservados."
+  "versionName": "0.9.19-alpha",
+  "versionCode": 50,
+  "file": "RedzoneFantasyTV-0.9.19-alpha.apk",
+  "sha256": "4e7bd83ccf5712a0e6b3388b4bc88e37d74d3748d95bfc8661db5d893918a86e",
+  "notes": "Safe View: al aparecer la cinta inferior se reserva su altura real y el video se ajusta proporcionalmente sin recortar el marcador de la transmisi\u00f3n. Al ocultarse recupera el \u00e1rea completa y la preferencia de imagen. Marcador Fantasy superior flotante. Icono y banner PNG xhdpi para mejorar la compatibilidad del launcher Fire TV. Conserva Live Stats, alertas y Channel Guide."
 }
