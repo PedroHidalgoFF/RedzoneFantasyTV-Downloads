@@ -1,8 +1,8 @@
 {
   "packageName": "com.redzonefantasy.tv",
-  "versionName": "0.9.16-alpha",
-  "versionCode": 47,
-  "file": "RedzoneFantasyTV-0.9.16-alpha.apk",
-  "sha256": "98131d79d5503710df0a6578586a0439676b4b1e1579ec051e3f094901699101",
-  "notes": "Quiet View: marcador compacto con fondo negro semitransparente sobre el video. La cinta descansa cinco minutos, muestra el inicio de tu alineaci\u00f3n ocho segundos, recorre tres vueltas y vuelve a ocultarse. S\u00f3lo los incrementos confirmados de +2.00 puntos o m\u00e1s muestran una tarjeta \u00fanica expandida, sin repetir al jugador; conserva Anti-Spoiler. Flecha abajo abre la selecci\u00f3n manual. Video estable, formato 000.00 y ciclo de enfrentamientos 30/4 segundos. Conserva Channel Guide y configuraci\u00f3n."
+  "versionName": "0.9.17-alpha",
+  "versionCode": 48,
+  "file": "RedzoneFantasyTV-0.9.17-alpha.apk",
+  "sha256": "629b7d6b41f389862efb0ab4fa37baa650dd5526225214976b15ddfa7cced607",
+  "notes": "Quiet View 2: cinta oculta por dos minutos, revisi\u00f3n peri\u00f3dica de tres vueltas y una vuelta completa despu\u00e9s de alertas durante el descanso. Alertas verdes desde +2.00 y rojas desde -1.00, con puntos confirmados y Anti-Spoiler. Marcador compacto sin espacio sobrante y VS centrado. Conserva Channel Guide y configuraci\u00f3n."
 }
